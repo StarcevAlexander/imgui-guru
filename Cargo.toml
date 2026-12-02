@@ -1,0 +1,13 @@
+[package]
+name = "imgui-guru"
+version = "0.1.0"
+edition = "2024"
+description = "Dear ImGui-style immediate mode GUI state engine for Rust - an ID stack with label hashing, mouse IO (position, clicks, drags), stateful Button/Checkbox/Slider widgets, persisting Windows with position/size/collapse, and per-frame draw-command collection. Zero dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/imgui-guru"
+homepage = "https://github.com/StarcevAlexander/imgui-guru"
+readme = "README.md"
+keywords = ["imgui", "immediate-mode", "gui", "widgets", "state"]
+categories = ["gui"]
+
+[dependencies]
